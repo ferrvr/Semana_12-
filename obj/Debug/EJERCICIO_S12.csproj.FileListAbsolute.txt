@@ -1,0 +1,8 @@
+C:\Users\andre\Downloads\SEMANA12\EJERCICIO_S12\bin\Debug\EJERCICIO_S12.exe.config
+C:\Users\andre\Downloads\SEMANA12\EJERCICIO_S12\bin\Debug\EJERCICIO_S12.exe
+C:\Users\andre\Downloads\SEMANA12\EJERCICIO_S12\bin\Debug\EJERCICIO_S12.pdb
+C:\Users\andre\Downloads\SEMANA12\EJERCICIO_S12\obj\Debug\EJERCICIO_S12.csproj.AssemblyReference.cache
+C:\Users\andre\Downloads\SEMANA12\EJERCICIO_S12\obj\Debug\EJERCICIO_S12.csproj.CoreCompileInputs.cache
+C:\Users\andre\Downloads\SEMANA12\EJERCICIO_S12\obj\Debug\EJERCICIO_S12.exe
+C:\Users\andre\Downloads\SEMANA12\EJERCICIO_S12\obj\Debug\EJERCICIO_S12.pdb
+C:\Users\andre\Downloads\SEMANA12\EJERCICIO_S12\obj\Debug\EJERCICIO_S12.exe.config
